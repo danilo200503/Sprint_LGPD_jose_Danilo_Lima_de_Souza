@@ -308,6 +308,35 @@ form textarea{
     outline:none;
 }
 
+.termo{
+    margin-right: 225px;
+    font-size: small;
+    
+}
+
+#c1{
+  position: absolute;
+    width: 20px;
+    height: 20px;
+    margin-top: 550px;
+}
+#c2{
+    position: absolute;
+   margin-top: 580px;
+    width: 20px;
+    height: 20px;
+}
+
+.dd1{
+    
+    margin-right: 145px;
+   
+}
+
+.dd2{
+     margin-right: 110px;
+    
+}
 
 
 .btn-enviar{
@@ -318,6 +347,8 @@ form textarea{
     cursor:pointer;
     font-weight:bold;
     height:45px;
+    width: 320px;
+     align-self:flex-start;
 }
 
 .btn-enviar:hover{
@@ -402,6 +433,38 @@ footer p{
     .imagem-carro img{
         width:100%;
     }
+
+    .termo{
+    margin-right: 0;
+    font-size: small;
+}
+
+#c1{
+    position: absolute;
+        width: 20px;
+        height: 20px;
+        margin-top: 550px;
+        
+}
+#c2{
+    position: absolute;
+   margin-top: 595px;
+    width: 20px;
+    height: 20px;
+}
+
+.dd1{
+    
+   
+       margin-right: 17px;
+   
+}
+
+.dd2{
+        margin-right: 0;
+    
+}
+
 
 }
 

@@ -118,7 +118,18 @@
                         name="mensagem"
                         placeholder="Sua Mensagem"
                         rows="5"
-                    ></textarea>
+                    ></textarea> 
+
+                    <p class="termo">“Os dados serão mantidos em nossa base de dados, 
+                        só <br> enquanto for desejado por você. A 
+                             qualquer momento, <br>
+                             será possível editar ou remover tais dados."<br> <a href="https://www.ford.com.br/politica-de-privacidade/" target="_blank">Termos e Condições</a></p>
+
+                <input id="c1" type ="checkbox" required
+                oninvalid="this.setCustomValidity('Por favor, aceite os termos e condições para prosseguir')"
+                oninput="this.setCustomValidity('')"><p class="dd1"> Sim.Li e concordo com os Termos e Condições</p>
+                <input  id="c2" type="checkbox"><p class="dd2"> Sim.Também quero receber descontos e novidades. </p>
+
 
                     <button
                         type="submit"

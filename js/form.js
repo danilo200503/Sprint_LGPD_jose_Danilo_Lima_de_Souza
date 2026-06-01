@@ -18,10 +18,18 @@ class contato {
 function Post(form, event) {
 
     event.preventDefault();
+         let check=document.getElementById("c1").checked
+
+        if (!check) {
+        alert("Por favor, aceite os Termos e Condições para prosseguir.");
+          return;
+    }
+        
 
     try {
-
+ 
         let data = new contato(
+             
 
             form.elements.namedItem("nome").value,
              form.elements.namedItem("sobrenome").value,
@@ -31,9 +39,11 @@ function Post(form, event) {
             form.elements.namedItem("mensagem").value
 
         );
+       
 
         Enviar();
 
+            
         localStorage.setItem(
             "contato",
             JSON.stringify(data)
@@ -61,13 +71,7 @@ function Post(form, event) {
 
         );
 
-        alert(
-
-            "Obrigado sr(a) " +
-            data.nome +
-            ", os dados foram enviados."
-
-        );
+    
 
         form.reset();
 
@@ -86,7 +90,8 @@ function Enviar() {
     var nome =
         document.getElementsByName("nome")[0];
 
-    if (nome.value != "") {
+    
+if (nome.value != "") {
 
         alert(
 
@@ -97,5 +102,6 @@ function Enviar() {
         );
 
     }
+    
 
 }
